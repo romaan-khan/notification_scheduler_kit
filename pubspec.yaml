@@ -1,6 +1,6 @@
 name: notification_scheduler_kit
 description: "Reliable local-notification scheduling logic for Dart and Flutter: daily and weekly rules, timezone offsets, DST gaps, and quiet hours."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/romaan-khan/notification_scheduler_kit
 repository: https://github.com/romaan-khan/notification_scheduler_kit
 issue_tracker: https://github.com/romaan-khan/notification_scheduler_kit/issues
@@ -8,6 +8,7 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
 topics:
   - notifications
-  - utilities
+  - scheduling
+  - timezone
 dev_dependencies:
   test: ^1.24.0
